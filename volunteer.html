@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Volunteer Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            background-color: #3399ff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header img {
+            max-width: 200px;
+            border-radius: 10px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .row label {
+            flex: 1 1 200px;
+            padding-right: 10px;
+            font-weight: bold;
+        }
+
+        .row input, .row textarea {
+            flex: 2 1 400px;
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .checkbox-group label {
+            width: 200px;
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #333;
+        }
+
+        button {
+            display: block;
+            width: 150px;
+            margin: 30px auto 0;
+            padding: 12px;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+    
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="https://img1.wsimg.com/isteam/ip/8ebc2386-7053-4aef-a803-231c202b1db1/Volunteer.jpg/:/cr=t:5.41%25,l:0%25,w:89.19%25,h:89.19%25"alt="Volunteer Image" />
+        <h1>VOLUNTEER APPLICATION FORM</h1>
+    </div>
+
+    <div class="container">
+        <form>
+
+            <div class="row">
+                <label>First Name:</label>
+                <input type="text" name="first_name" required>
+            </div>
+
+            <div class="row">
+                <label>Last Name:</label>
+                <input type="text" name="last_name" required>
+            </div>
+
+            <div class="row">
+                <label>Phone Number:</label>
+                <input type="tel" name="phone" placeholder="(000) 000-0000" required>
+            </div>
+
+            <div class="row">
+                <label>Email:</label>
+                <input type="email" name="email" placeholder="example@example.com" required>
+            </div>
+
+            <h3>Address</h3>
+
+            <div class="row">
+                <label>Street Address Line 1:</label>
+                <input type="text" name="street_address1">
+            </div>
+
+            <div class="row">
+                <label>Street Address Line 2:</label>
+                <input type="text" name="street_address2">
+            </div>
+
+            <div class="row">
+                <label>City:</label>
+                <input type="text" name="city">
+            </div>
+
+            <div class="row">
+                <label>State/Province:</label>
+                <input type="text" name="state">
+            </div>
+
+            <div class="row">
+                <label>Postal/Zip Code:</label>
+                <input type="text" name="postal_code">
+            </div>
+
+            <h3>Skills</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="skills" value="First Aid"> First Aid</label>
+                <label><input type="checkbox" name="skills" value="Teaching"> Teaching</label>
+                <label><input type="checkbox" name="skills" value="Financial Aid"> Financial Aid</label>
+                <label><input type="checkbox" name="skills" value="Building and Renovating"> Building and Renovating</label>
+                <label><input type="checkbox" name="skills" value="IT"> IT</label>
+                <label><input type="checkbox" name="skills" value="Childcare"> Childcare</label>
+                <label><input type="checkbox" name="skills" value="Special Needs"> Special Needs</label>
+                <label><input type="checkbox" name="skills" value="Law & Human Rights"> Law & Human Rights</label>
+            </div>
+
+            <h3>Days of Work</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="days" value="Monday"> Monday</label>
+                <label><input type="checkbox" name="days" value="Tuesday"> Tuesday</label>
+                <label><input type="checkbox" name="days" value="Wednesday"> Wednesday</label>
+                <label><input type="checkbox" name="days" value="Thursday"> Thursday</label>
+                <label><input type="checkbox" name="days" value="Friday"> Friday</label>
+                <label><input type="checkbox" name="days" value="Saturday"> Saturday</label>
+                <label><input type="checkbox" name="days" value="Sunday"> Sunday</label>
+            </div>
+
+            <div class="row">
+                <label>SkillSets or Area of Interests:</label>
+                <textarea name="interests" rows="4"></textarea>
+            </div>
+
+            <div class="row">
+                <label>Comments:</label>
+                <textarea name="comments" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+        <a href="index.html">Back to home</a>
+
+    </div>
+     
+</body>
+</html>
+           
